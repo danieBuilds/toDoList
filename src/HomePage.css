@@ -1,0 +1,205 @@
+body{
+    margin: 0%;
+    background-color: rgb(247, 227, 202);
+}
+.header{
+    background-color: rgb(197, 131, 50);
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    justify-self: center;
+    width: 80%;
+    box-shadow: 3px 5px 10px rgba(2, 3, 0, 0.1);
+    border-radius: 10px;	
+    color: aliceblue;
+}
+.header button{
+    background-color: rgb(129, 77, 12);
+    color: white;
+    border: none;
+    padding: 4px 17px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+.header button:hover{
+    background-color: rgb(68, 40, 6);
+}
+.header span{
+    margin: 0;
+    font-size: 24px;
+    padding-top: 14px;
+}
+.home{
+    color: rgb(72, 96, 117);
+    display: flex;
+    justify-self: center;
+    max-width: 20em;
+    flex-wrap: wrap;
+}
+.navigation{
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    margin-left: 10%;
+    border-radius: 1rem;
+    background-color: whitesmoke;
+    padding: 5px;
+    height: auto;
+    max-width: 80%;
+    width:grow 1;
+    overflow-wrap: break-word;
+}
+.todo-items{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    text-align: left;
+    border-radius: 1rem;
+    width: 90%;
+    margin-left: 15px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.1); ;
+    overflow-wrap: break-word;
+
+    input{
+        display: flex;
+        background-color: aqua;
+        height: 2em;
+        align-self: center;
+    }
+}
+.content{
+    color: brown;
+    width: calc(5em + 20vw);
+    text-overflow: clip;
+    align-self: center;
+}
+.todo-items button{
+    border-style: hidden;
+    color: rgb(80, 56, 56);
+    background-color: rgb(243, 192, 124);
+    border-radius: 1rem;
+    padding: 5px 10px;
+    font-size: large;
+    display: flex;
+    height: 6vh;
+    align-self: center;
+    justify-self: right;
+    margin-right: 5px;
+    z-index: 1;
+}
+.todo-items button:hover{
+    background-color: rgb(219, 128, 24);
+}
+.overlay{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+.addToList{
+    position: absolute;
+    top: 20vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-self: center;
+    background-color: rgba(197, 131, 50);
+    height: 70vh;
+    width: 80vw;
+    justify-self: center;
+    border-radius: 0.7rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+} 
+textarea{
+    height: 10rem;
+    width: 100%;
+    resize: none;
+}
+form{
+    width: 50%;
+    margin: 0;
+    input{
+        display: flex;
+        justify-self: center;
+        text-align: center;
+    }
+}
+.addToList h2{
+    margin-left: 2rem;
+    font-family: sans-serif;
+    color: aliceblue;
+    margin-bottom: 0;
+}
+.addToList button{
+    display: flex;
+    width: 10rem;
+    padding: 1rem;
+    margin-top: 1em;
+    border-radius: 0.5rem;
+    border-style: none;
+    background-color: rgb(96, 71, 38);
+    color: aliceblue;
+    justify-self: center;
+    justify-content: center;
+}
+.addToList button:hover{
+    background-color: rgb(79, 42, 14);
+    }
+
+/* @media screen and (max-width: 480px) {
+    .addToList {
+        display: flex;
+        background-color: rgba(158, 83, 39, 0.5);
+        height: 20rem;
+        width: 100%;
+        justify-self: center;
+        position: absolute;
+        right: 0%;
+        bottom: 25%;
+        border-radius: 30px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        z-index: 2;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+    textarea{
+        height: 10rem;
+        width: 10rem;
+    }
+    .addToList h2{
+        margin-left: 0.5rem;
+        font-family: sans-serif;
+        color: aliceblue;
+    }
+    .addToList button{
+        padding: 0.5rem;
+        border-radius: 1rem;
+        border-style: hidden;
+        background-color: rgb(182, 114, 25);
+        color: aliceblue;
+        box-shadow: 0px 4px 6px rgb(82, 39, 4);
+        transition: all ease-in;
+        }
+    .addToList button:hover{
+        transform: scale(1.4);
+        background-color: aliceblue;
+    }
+
+} */
